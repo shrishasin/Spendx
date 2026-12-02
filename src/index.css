@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sx-bg: #faf8ff;
+  --sx-bg-secondary: #f0ebf9;
+  --sx-surface: rgba(255, 255, 255, 0.82);
+  --sx-surface-strong: rgba(255, 255, 255, 0.96);
+  --sx-border: rgba(112, 41, 217, 0.14);
+  --sx-border-gold: rgba(184, 134, 45, 0.28);
+  --sx-text: #160d29;
+  --sx-muted: #5d5274;
+  --sx-gold: #b8862d;
+  --sx-champagne: #d6ad60;
+  --sx-purple: #7029d9;
+  --sx-violet: #9333ea;
+}
+
+html.dark {
+  --sx-bg: #08070d;
+  --sx-bg-secondary: #160d29;
+  --sx-surface: rgba(22, 13, 41, 0.62);
+  --sx-surface-strong: rgba(18, 12, 34, 0.9);
+  --sx-border: rgba(168, 85, 247, 0.18);
+  --sx-border-gold: rgba(214, 173, 96, 0.28);
+  --sx-text: #ffffff;
+  --sx-muted: #a5a0b2;
+  --sx-gold: #d6ad60;
+  --sx-champagne: #f4d58d;
+  --sx-purple: #7029d9;
+  --sx-violet: #a855f7;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--sx-bg);
+  color: var(--sx-text);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Ambient futuristic background mesh */
+.spendx-ambient-bg {
+  background:
+    radial-gradient(circle at 12% 10%, rgba(112, 41, 217, 0.24), transparent 38%),
+    radial-gradient(circle at 86% 14%, rgba(214, 173, 96, 0.14), transparent 34%),
+    radial-gradient(circle at 50% 92%, rgba(168, 85, 247, 0.14), transparent 44%),
+    var(--sx-bg);
+}
+
+html:not(.dark) .spendx-ambient-bg {
+  background:
+    radial-gradient(circle at 12% 10%, rgba(112, 41, 217, 0.12), transparent 40%),
+    radial-gradient(circle at 88% 12%, rgba(214, 173, 96, 0.16), transparent 36%),
+    radial-gradient(circle at 50% 90%, rgba(168, 85, 247, 0.08), transparent 45%),
+    var(--sx-bg);
+}
+
+.glass-panel {
+  background: var(--sx-surface);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--sx-border);
+}
+
+.glass-panel-gold {
+  background: var(--sx-surface);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid var(--sx-border-gold);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #d6ad60 0%, #f4d58d 48%, #d6ad60 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html:not(.dark) .gold-gradient-text {
+  background: linear-gradient(135deg, #9a6d1f 0%, #c89436 50%, #8b5e14 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.purple-gold-gradient {
+  background: linear-gradient(135deg, #7029d9 0%, #a855f7 55%, #d6ad60 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 3D Card Flip helpers */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(168, 85, 247, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(214, 173, 96, 0.55);
+}
+
+/* iOS Safe Area Spacing */
+.safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 12px);
+}
+
+/* Hide scrollbar for horizontal swipeable carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  .lg\:pl-64 {
+    padding-left: 0 !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #160d29 !important;
+  }
+}

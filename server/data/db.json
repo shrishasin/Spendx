@@ -1,0 +1,205 @@
+{
+  "users": [
+    {
+      "id": "3531124b-40dd-4da5-b002-bf5e2d3ba7d3",
+      "name": "shrisha sinha",
+      "email": "shrishasinha2006@gmail.com",
+      "passwordHash": "$2a$10$apRC1CuhLm.SAsVyV1yxdu28PfKSCcERaWWlJcjZSO5FGw1d4POcS",
+      "currency": "INR",
+      "createdAt": "2026-11-29T08:38:39.307Z"
+    }
+  ],
+  "userStates": {
+    "3531124b-40dd-4da5-b002-bf5e2d3ba7d3": {
+      "isDemo": false,
+      "theme": "dark",
+      "currency": "USD",
+      "activeWorkspaceId": "ws-personal",
+      "profile": {
+        "name": "shrisha sinha",
+        "email": "shrishasinha2006@gmail.com",
+        "role": "Private Wealth Member",
+        "monthlySavingsTarget": 1500
+      },
+      "workspaces": [
+        {
+          "id": "ws-personal",
+          "name": "Personal",
+          "type": "Personal",
+          "icon": "User",
+          "accent": "#A855F7",
+          "monthlyBudget": 6000,
+          "card": {
+            "holder": "SHRISHA SINHA",
+            "maskedNumber": "•••• •••• •••• 8492",
+            "expiry": "09/29",
+            "cvvPlaceholder": "•••",
+            "tier": "SpendX Obsidian Metal",
+            "limit": 15000
+          },
+          "categories": [
+            {
+              "id": "cat-food",
+              "name": "Food & Dining",
+              "color": "#D6AD60",
+              "icon": "Utensils",
+              "budget": 650
+            },
+            {
+              "id": "cat-shopping",
+              "name": "Shopping",
+              "color": "#A855F7",
+              "icon": "ShoppingBag",
+              "budget": 550
+            },
+            {
+              "id": "cat-transport",
+              "name": "Transportation",
+              "color": "#38BDF8",
+              "icon": "Car",
+              "budget": 300
+            },
+            {
+              "id": "cat-entertainment",
+              "name": "Entertainment",
+              "color": "#F472B6",
+              "icon": "Film",
+              "budget": 240
+            },
+            {
+              "id": "cat-health",
+              "name": "Health",
+              "color": "#34D399",
+              "icon": "HeartPulse",
+              "budget": 280
+            },
+            {
+              "id": "cat-education",
+              "name": "Education",
+              "color": "#60A5FA",
+              "icon": "GraduationCap",
+              "budget": 350
+            },
+            {
+              "id": "cat-bills",
+              "name": "Bills & Utilities",
+              "color": "#FBBF24",
+              "icon": "Zap",
+              "budget": 480
+            },
+            {
+              "id": "cat-travel",
+              "name": "Travel",
+              "color": "#818CF8",
+              "icon": "Plane",
+              "budget": 700
+            },
+            {
+              "id": "cat-subs",
+              "name": "Subscriptions",
+              "color": "#C084FC",
+              "icon": "Repeat",
+              "budget": 180
+            },
+            {
+              "id": "cat-personal",
+              "name": "Personal Care",
+              "color": "#FB7185",
+              "icon": "Sparkles",
+              "budget": 200
+            },
+            {
+              "id": "cat-invest",
+              "name": "Investments",
+              "color": "#F4D58D",
+              "icon": "TrendingUp",
+              "budget": 900
+            },
+            {
+              "id": "cat-other",
+              "name": "Other",
+              "color": "#A5A0B2",
+              "icon": "Layers",
+              "budget": 220
+            }
+          ],
+          "wallets": [
+            {
+              "id": "wal-bank-1",
+              "name": "Primary Checking",
+              "type": "Bank Account",
+              "balance": 7735,
+              "color": "#7029D9",
+              "institution": "SpendX Vault"
+            },
+            {
+              "id": "wal-cash-1",
+              "name": "Everyday Cash",
+              "type": "Cash",
+              "balance": 0,
+              "color": "#D6AD60",
+              "institution": "Physical Wallet"
+            }
+          ],
+          "transactions": [
+            {
+              "id": "4fd0aa65-f0a6-49fa-9779-652606c5419d",
+              "name": "portfolio",
+              "amount": 10000,
+              "originalAmount": 10000,
+              "originalCurrency": "USD",
+              "exchangeRate": 1,
+              "type": "income",
+              "categoryId": "cat-other",
+              "envelopeId": null,
+              "walletId": "wal-bank-1",
+              "paymentMethod": "SpendX Card",
+              "date": "2026-11-29",
+              "time": "16:45",
+              "notes": ""
+            },
+            {
+              "id": "7f63b974-9b66-4fcf-ad0d-aeb732ac6e01",
+              "name": "punjab grill",
+              "amount": 2165,
+              "type": "expense",
+              "categoryId": "cat-food",
+              "walletId": "wal-bank-1",
+              "paymentMethod": "Apple Pay",
+              "date": "2026-11-29",
+              "time": "14:31",
+              "notes": ""
+            },
+            {
+              "id": "4f0e35b3-10af-42cd-a23a-b8e9bbe6c2a7",
+              "name": "zara",
+              "amount": 100,
+              "type": "expense",
+              "categoryId": "cat-shopping",
+              "walletId": "wal-bank-1",
+              "paymentMethod": "SpendX Card",
+              "date": "2026-11-29",
+              "time": "14:18",
+              "notes": ""
+            }
+          ],
+          "scheduledTransactions": [],
+          "reminders": [],
+          "savingsGoals": [],
+          "envelopes": [
+            {
+              "id": "d8264146-f681-4928-85ad-e8a15853d72c",
+              "name": "house party",
+              "categoryId": "cat-food",
+              "allocated": 5000,
+              "color": "#D6AD60",
+              "icon": "Utensils",
+              "notes": ""
+            }
+          ]
+        }
+      ],
+      "updatedAt": "2026-11-29T11:15:55.969Z"
+    }
+  }
+}
